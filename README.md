@@ -9,9 +9,9 @@ An AI agent drafts a code change. Your checks test it. Failures go back to the a
 ![The review screen: on the left, what the agent did and a check that failed on its first draft. On the right, the diff with buttons to approve, ask for changes or reject](docs/review.png)
 
 ```
-you ──task──▶ agent ──edits──▶ private checkout ──▶ your checks ──pass──▶ your review ──approve──▶ new branch
-                ▲                                       │                     │
-                └───────────────── failures ────────────┴──── your notes ─────┘
+task ─▶ agent ─▶ your checks ─pass─▶ your review ─approve─▶ new branch
+          ▲           │                   │
+          └─ failures ┴──── your notes ───┘
 ```
 
 ## Why
