@@ -1,0 +1,8 @@
+{
+  "rules": ["AGENTS.md"],
+  "checks": [
+    { "name": "money rules", "command": "node", "args": ["scripts/check-money.js"] },
+    { "name": "tests", "command": "node", "args": ["--test"] }
+  ],
+  "protected": ["scripts/**"]
+}
