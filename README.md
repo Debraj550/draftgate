@@ -1,8 +1,12 @@
 # DraftGate
 
+[![CI](https://github.com/Debraj550/draftgate/actions/workflows/ci.yml/badge.svg)](https://github.com/Debraj550/draftgate/actions/workflows/ci.yml)
+
 An AI agent drafts a code change. Your checks test it. Failures go back to the agent. When everything passes, you see the diff, and **nothing reaches your branches until you approve it**.
 
 **[Watch a recorded run](https://debraj550.github.io/draftgate/)** in the review screen. No sign-in or API key needed.
+
+![The review screen: on the left, what the agent did and a check that failed on its first draft. On the right, the diff with buttons to approve, ask for changes or reject](docs/review.png)
 
 ```
 you ──task──▶ agent ──edits──▶ private checkout ──▶ your checks ──pass──▶ your review ──approve──▶ new branch
