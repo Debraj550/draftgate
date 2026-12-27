@@ -1,0 +1,28 @@
+{
+  "name": "draftgate-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@10.32.1",
+  "scripts": {
+    "check": "nx run-many -t lint typecheck test build",
+    "build": "nx run-many -t build",
+    "draftgate": "node packages/cli/dist/main.js",
+    "demo": "nx run-many -t build --outputStyle=stream-without-prefixes && node scripts/demo.mjs",
+    "demo:record": "nx build @draftgate/cli && node scripts/demo.mjs --record"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.19.5",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "nx": "^24.2.1",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@draftgate/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "draftgate": "./dist/main.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@draftgate/core": "workspace:*",
+    "zod": "^4.6.7"
+  }
+}
