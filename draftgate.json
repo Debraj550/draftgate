@@ -1,0 +1,13 @@
+{
+  "rules": ["AGENTS.md"],
+  "setup": [
+    {
+      "name": "install",
+      "command": "pnpm",
+      "args": ["install", "--frozen-lockfile", "--prefer-offline"],
+      "timeoutSeconds": 300
+    }
+  ],
+  "checks": [{ "name": "lint, types, tests and build", "command": "pnpm", "args": ["check"], "timeoutSeconds": 600 }],
+  "protected": ["eslint.config.js", "tsconfig.base.json", "nx.json"]
+}
